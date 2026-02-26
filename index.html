@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito de Compras - Tienda Online</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <h1 class="logo"> Tienda</h1>
+            <button id="cart-btn" class="cart-btn" aria-label="Abrir carrito de compras">
+                 Carrito
+                <span id="cart-badge" class="cart-badge">0</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+ 
+        <section class="catalog-section">
+            <div class="catalog-container">
+                <h2>Catálogo de Productos</h2>
+                <div id="products-list" class="products-grid">
+               
+                </div>
+            </div>
+        </section>
+
+        <div id="cart-modal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Tu Carrito de Compras</h2>
+                    <button id="close-cart-btn" class="close-btn" aria-label="Cerrar carrito">&times;</button>
+                </div>
+                <div id="cart-items" class="cart-items">
+                </div>
+                <div id="cart-empty" class="cart-empty">
+                    <p>Tu carrito está vacío</p>
+                </div>
+                <div class="cart-footer">
+                    <div class="cart-summary">
+                        <p class="subtotal">Subtotal: $<span id="subtotal">0.00</span></p>
+                    </div>
+                    <div class="cart-actions">
+                        <button id="clear-cart-btn" class="btn btn-secondary">Vaciar Carrito</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+   
+        <div id="cart-overlay" class="modal-overlay"></div>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

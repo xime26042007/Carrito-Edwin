@@ -1,0 +1,22 @@
+{
+  "name": "carrito-compras",
+  "version": "1.0.0",
+  "description": "Aplicación de carrito de compras con catálogo, LocalStorage y pruebas unitarias",
+  "main": "js/app.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage"
+  },
+  "keywords": [
+    "carrito",
+    "compras",
+    "ecommerce",
+    "javascript"
+  ],
+  "author": "SENA",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.5.0"
+  }
+}
